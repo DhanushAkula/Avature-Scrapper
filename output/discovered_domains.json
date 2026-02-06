@@ -1,0 +1,122 @@
+[
+  {
+    "original_domain": "careers.bankofamerica.com",
+    "valid_avature": true,
+    "canonical_url": "https://careers.bankofamerica.com/en-us",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "jobs.ally.com",
+    "valid_avature": true,
+    "canonical_url": "https://www.ally.com/about/careers/",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "jobs.boeing.com",
+    "valid_avature": true,
+    "canonical_url": "https://jobs.boeing.com/",
+    "job_listing_endpoint": "https://jobs.boeing.com/careers/SearchJobs",
+    "scraping_strategy": "HTML-List",
+    "notes": [
+      "HTML Job Search page found."
+    ]
+  },
+  {
+    "original_domain": "jobs.usps.com",
+    "valid_avature": true,
+    "canonical_url": "https://jobs.usps.com/careers",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "careers.pepsico.com",
+    "valid_avature": true,
+    "canonical_url": "https://www.pepsicojobs.com/main",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "jobs.nike.com",
+    "valid_avature": true,
+    "canonical_url": "https://careers.nike.com/jobs",
+    "job_listing_endpoint": "https://jobs.nike.com/careers/SearchJobs",
+    "scraping_strategy": "HTML-List",
+    "notes": [
+      "HTML Job Search page found."
+    ]
+  },
+  {
+    "original_domain": "careers.nike.com",
+    "valid_avature": true,
+    "canonical_url": "https://careers.nike.com/",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "careers.bp.com",
+    "valid_avature": true,
+    "canonical_url": "https://careers.bp.com/",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "careers.kohls.com",
+    "valid_avature": true,
+    "canonical_url": "https://careers.kohls.com/",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "careers.bain.com",
+    "valid_avature": true,
+    "canonical_url": "https://careers.bain.com/",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "jobs.metlife.com",
+    "valid_avature": true,
+    "canonical_url": "https://www.metlifecareers.com/en_US/ml",
+    "job_listing_endpoint": "https://www.metlifecareers.com/en_US/ml/SearchJobs",
+    "scraping_strategy": "HTML-List",
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  },
+  {
+    "original_domain": "homedepot.avature.net",
+    "valid_avature": true,
+    "canonical_url": "https://homedepot.avature.net/",
+    "job_listing_endpoint": null,
+    "scraping_strategy": null,
+    "notes": [
+      "Specific JobSearch endpoint not confirmed; requires crawling canonical URL."
+    ]
+  }
+]

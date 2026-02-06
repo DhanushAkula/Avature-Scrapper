@@ -1,0 +1,15 @@
+# Large data files
+data/Urls.txt
+output/all_sites_to_scrape.json
+output/jobs.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
